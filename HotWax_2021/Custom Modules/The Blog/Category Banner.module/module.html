@@ -1,3 +1,5 @@
+{% from 'hotwax-theme/macros/button.html' import button %}
+{% from 'hotwax-theme/macros/responsive-image.html' import responsive_img %}
 <div class="category-banner-outer">
   <div class="page-center release-notes">
     <div class="category-banner-sub">
@@ -12,14 +14,7 @@
            >
           <div class="category-banner-image">
             {% if module.banner_image.src %}
-            {% set sizeAttrs = 'width="{{ module.banner_image.width }}" height="{{ module.banner_image.height }}"' %}
-            {% if module.banner_image.size_type == 'auto' %}
-            {% set sizeAttrs = 'width="{{ module.banner_image.width }}" height="{{ module.banner_image.height }}" style="max-width: 100%; height: auto;"' %}
-            {% elif module.banner_image.size_type == 'auto_custom_max' %}
-            {% set sizeAttrs = 'width="{{ module.banner_image.max_width }}" height="{{ module.banner_image.max_height }}" style="max-width: 100%; height: auto;"' %}
-            {% endif %}
-            {% set loadingAttr = module.banner_image.loading != 'disabled' ? 'loading="{{ module.banner_image.loading }}"' : '' %}
-            <img src="{{ module.banner_image.src }}" alt="{{ module.banner_image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {{ responsive_img(module.banner_image.src, module.banner_image.width, module.banner_image.height, 1040, '(max-width: 767px) calc(100vw - 72px), (max-width: 1279px) 41vw, 520px', module.banner_image.alt, hero=true) }}
             {% endif %}
           </div>
         </a>
@@ -39,22 +34,37 @@
           </h2>
         </div>
         <div class="banner-details-read-time">
+          {% if module.read_time %}
           <h4>
             {{ module.read_time }}
           </h4>
+          {% endif %}
         </div>
+        {% if module.banner_subtitle or module.banner_subtitle_highlight %}
+        <p class="banner-details-subtitle hw-style-h3">{{ module.banner_subtitle|escape }}{% if module.banner_subtitle and module.banner_subtitle_highlight %} {% endif %}{% if module.banner_subtitle_highlight %}<b class="hw-highlight">{{ module.banner_subtitle_highlight|escape }}</b>{% endif %}</p>
+        {% endif %}
+        {% if module.banner_description %}
+        <div class="banner-details-description">
+          {{ module.banner_description }}
+        </div>
+        {% endif %}
+        {% if module.add_cta %}
+        <div class="banner-details-cta">
+          {{ button(module.cta_link, module.cta_label, module.button_style) }}
+        </div>
+        {% endif %}
+        {% if module.redirection_link_text|trim %}
         <div class="banner-details-link-wrap">
           {% set href = module.redirection_link.url.href %}
           {% if module.redirection_link.url.type is equalto "EMAIL_ADDRESS" %}
           {% set href = "mailto:" + href %}
           {% endif %}
-          <a href="{{ href }}"
+          <a class="hw-more" href="{{ href }}"
              {% if module.redirection_link.open_in_new_tab %}target="_blank"{% endif %}
              {% if module.redirection_link.rel %}rel="{{ module.redirection_link.rel }}"{% endif %}
-             >
-            {{ module.redirection_link_text }}
-          </a>
+             >{{ module.redirection_link_text|trim }}</a>
         </div>
+        {% endif %}
       </div>
     </div>
   </div>
