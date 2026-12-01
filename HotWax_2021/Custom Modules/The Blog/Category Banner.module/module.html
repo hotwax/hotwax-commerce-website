@@ -1,3 +1,4 @@
+{% from 'hotwax-theme/macros/button.html' import button %}
 <div class="category-banner-outer">
   <div class="page-center release-notes">
     <div class="category-banner-sub">
@@ -39,22 +40,37 @@
           </h2>
         </div>
         <div class="banner-details-read-time">
+          {% if module.read_time %}
           <h4>
             {{ module.read_time }}
           </h4>
+          {% endif %}
         </div>
+        {% if module.banner_subtitle or module.banner_subtitle_highlight %}
+        <p class="banner-details-subtitle hw-style-h3">{{ module.banner_subtitle|escape }}{% if module.banner_subtitle and module.banner_subtitle_highlight %} {% endif %}{% if module.banner_subtitle_highlight %}<b class="hw-highlight">{{ module.banner_subtitle_highlight|escape }}</b>{% endif %}</p>
+        {% endif %}
+        {% if module.banner_description %}
+        <div class="banner-details-description">
+          {{ module.banner_description }}
+        </div>
+        {% endif %}
+        {% if module.add_cta %}
+        <div class="banner-details-cta">
+          {{ button(module.cta_link, module.cta_label, module.button_style) }}
+        </div>
+        {% endif %}
+        {% if module.redirection_link_text|trim %}
         <div class="banner-details-link-wrap">
           {% set href = module.redirection_link.url.href %}
           {% if module.redirection_link.url.type is equalto "EMAIL_ADDRESS" %}
           {% set href = "mailto:" + href %}
           {% endif %}
-          <a href="{{ href }}"
+          <a class="hw-more" href="{{ href }}"
              {% if module.redirection_link.open_in_new_tab %}target="_blank"{% endif %}
              {% if module.redirection_link.rel %}rel="{{ module.redirection_link.rel }}"{% endif %}
-             >
-            {{ module.redirection_link_text }}
-          </a>
+             >{{ module.redirection_link_text|trim }}</a>
         </div>
+        {% endif %}
       </div>
     </div>
   </div>
