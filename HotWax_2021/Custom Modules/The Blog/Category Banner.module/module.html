@@ -1,4 +1,5 @@
 {% from 'hotwax-theme/macros/button.html' import button %}
+{% from 'hotwax-theme/macros/responsive-image.html' import responsive_img %}
 <div class="category-banner-outer">
   <div class="page-center release-notes">
     <div class="category-banner-sub">
@@ -13,14 +14,7 @@
            >
           <div class="category-banner-image">
             {% if module.banner_image.src %}
-            {% set sizeAttrs = 'width="{{ module.banner_image.width }}" height="{{ module.banner_image.height }}"' %}
-            {% if module.banner_image.size_type == 'auto' %}
-            {% set sizeAttrs = 'width="{{ module.banner_image.width }}" height="{{ module.banner_image.height }}" style="max-width: 100%; height: auto;"' %}
-            {% elif module.banner_image.size_type == 'auto_custom_max' %}
-            {% set sizeAttrs = 'width="{{ module.banner_image.max_width }}" height="{{ module.banner_image.max_height }}" style="max-width: 100%; height: auto;"' %}
-            {% endif %}
-            {% set loadingAttr = module.banner_image.loading != 'disabled' ? 'loading="{{ module.banner_image.loading }}"' : '' %}
-            <img src="{{ module.banner_image.src }}" alt="{{ module.banner_image.alt }}" {{ loadingAttr }} {{ sizeAttrs }}>
+            {{ responsive_img(module.banner_image.src, module.banner_image.width, module.banner_image.height, 1040, '(max-width: 767px) calc(100vw - 72px), (max-width: 1279px) 41vw, 520px', module.banner_image.alt, hero=true) }}
             {% endif %}
           </div>
         </a>
