@@ -1,5 +1,6 @@
 {% set has_bio = module.member|map(attribute="member_description")|join("")|replace("&nbsp;", "")|striptags|trim|length > 0 %}
-{% set cols = [module.member|length, 4]|min %}
+{% set cols = module.member|length %}
+{% if cols > 4 %}{% set cols = 4 %}{% endif %}
 <div class="members{% if has_bio %} page-center{% else %} members--compact members--cols-{{ cols }}{% endif %}">
     {% for item in module.member %}
         <div class="member">
