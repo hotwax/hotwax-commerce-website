@@ -40,3 +40,32 @@
 .member-description {
     
 }
+
+.members--compact {
+    display: grid;
+    gap: 32px;
+}
+
+.members--cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.members--cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.members--cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.members--compact .member {
+    width: auto;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.members--compact .member-headshot img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 991px) {
+    .members--cols-3,
+    .members--cols-4 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px;
+    }
+}
