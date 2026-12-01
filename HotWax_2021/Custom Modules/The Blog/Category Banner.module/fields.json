@@ -79,6 +79,112 @@
   "display_width" : null,
   "default" : "10 Min Read"
 }, {
+  "id" : "banner_subtitle",
+  "name" : "banner_subtitle",
+  "label" : "Banner Subtitle",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : ""
+}, {
+  "id" : "banner_subtitle_highlight",
+  "name" : "banner_subtitle_highlight",
+  "label" : "Banner Subtitle Red Words",
+  "help_text" : "Shown in red after the subtitle.",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : ""
+}, {
+  "id" : "banner_description",
+  "name" : "banner_description",
+  "label" : "Banner Description",
+  "required" : false,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : ""
+}, {
+  "id" : "add_cta",
+  "name" : "add_cta",
+  "label" : "Add CTA",
+  "required" : false,
+  "locked" : false,
+  "display" : "checkbox",
+  "type" : "boolean",
+  "display_width" : null,
+  "default" : false
+}, {
+  "id" : "cta_link",
+  "name" : "cta_link",
+  "label" : "CTA Link",
+  "required" : false,
+  "locked" : false,
+  "visibility" : {
+    "controlling_field" : "add_cta",
+    "controlling_field_path" : null,
+    "controlling_value_regex" : "true",
+    "property" : null,
+    "operator" : "EQUAL",
+    "access" : null
+  },
+  "supported_types" : [ "EXTERNAL", "CONTENT", "FILE", "EMAIL_ADDRESS", "BLOG" ],
+  "show_advanced_rel_options" : false,
+  "type" : "link",
+  "display_width" : null,
+  "default" : {
+    "url" : {
+      "type" : "EXTERNAL",
+      "href" : "https://www.hotwax.co/connect"
+    },
+    "open_in_new_tab" : false,
+    "no_follow" : false
+  }
+}, {
+  "id" : "cta_label",
+  "name" : "cta_label",
+  "label" : "CTA Label",
+  "required" : false,
+  "locked" : false,
+  "visibility" : {
+    "controlling_field" : "add_cta",
+    "controlling_field_path" : null,
+    "controlling_value_regex" : "true",
+    "property" : null,
+    "operator" : "EQUAL",
+    "access" : null
+  },
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Book a demo"
+}, {
+  "id" : "button_style",
+  "name" : "button_style",
+  "label" : "Button style",
+  "required" : false,
+  "locked" : false,
+  "visibility" : {
+    "controlling_field" : "add_cta",
+    "controlling_field_path" : null,
+    "controlling_value_regex" : "true",
+    "property" : null,
+    "operator" : "EQUAL",
+    "access" : null
+  },
+  "display" : "select",
+  "choices" : [ [ "primary", "Primary" ], [ "secondary", "Secondary" ] ],
+  "multiple" : false,
+  "reordering_enabled" : true,
+  "preset" : null,
+  "type" : "choice",
+  "display_width" : null,
+  "default" : "primary"
+}, {
   "id" : "7ba906ce-2cf8-c381-5b44-ad32b3befc03",
   "name" : "redirection_link",
   "label" : "Redirection Link",
