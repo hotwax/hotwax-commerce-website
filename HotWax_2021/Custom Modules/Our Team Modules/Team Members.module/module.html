@@ -1,4 +1,7 @@
-<div class="members page-center">
+{% set has_bio = module.member|map(attribute="member_description")|join("")|replace("&nbsp;", "")|striptags|trim|length > 0 %}
+{% set cols = module.member|length %}
+{% if cols > 4 %}{% set cols = 4 %}{% endif %}
+<div class="members{% if has_bio %} page-center{% else %} members--compact members--cols-{{ cols }}{% endif %}">
     {% for item in module.member %}
         <div class="member">
             {% if item.headshot.src %}
@@ -15,7 +18,9 @@
             {% endif %}
             <h3 class="member-name">{% inline_text field="founder_name" value="{{ item.founder_name }}" %}</h3>
             <p class="member-title">{% inline_text field="member_title" value="{{ item.member_title }}" %}</p>
-            <p class="member-description">{% inline_rich_text field="member_description" value="{{ item.member_description }}" %}</p>
+            {% if has_bio %}
+                <p class="member-description">{% inline_rich_text field="member_description" value="{{ item.member_description }}" %}</p>
+            {% endif %}
         </div>
     {% endfor %}
 </div>
