@@ -1,0 +1,289 @@
+[ {
+  "id" : "heading",
+  "name" : "heading",
+  "label" : "Heading",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "heading.text",
+    "name" : "text",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "How order routing works"
+  }, {
+    "id" : "heading.description",
+    "name" : "description",
+    "label" : "Description",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Every online order can ship from more than one store or warehouse. The right one depends on what matters most for that order: a lower shipping cost, a faster delivery, a full shelf in a busy store, or selling slow stock at full price."
+  }, {
+    "id" : "heading.anchor_id",
+    "name" : "anchor_id",
+    "label" : "Anchor ID",
+    "help_text" : "Optional. Lets a menu link jump to this section.",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "How order routing works",
+    "description" : "Every online order can ship from more than one store or warehouse. The right one depends on what matters most for that order: a lower shipping cost, a faster delivery, a full shelf in a busy store, or selling slow stock at full price.",
+    "anchor_id" : ""
+  }
+}, {
+  "id" : "points",
+  "name" : "points",
+  "label" : "Points",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : 3,
+    "max" : 3,
+    "sorting_label_field" : "points.title",
+    "default" : 3
+  },
+  "children" : [ {
+    "id" : "points.title",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  }, {
+    "id" : "points.text",
+    "name" : "text",
+    "label" : "Description",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "title" : "Runs on your schedule",
+    "text" : "Routing runs on a schedule your team sets, as often as every minute. A separate run can retry orders that are still waiting for stock."
+  }, {
+    "title" : "Urgent orders go first",
+    "text" : "Orders are grouped by shipping method, priority, sales channel or promise date, and each group is routed in the sequence you choose. Same-day and next-day orders go first, so they get the nearby stock before standard orders do."
+  }, {
+    "title" : "Rules tried one by one",
+    "text" : "Each group follows a ladder of rules. The first rule names the ideal locations, and anything it can't place moves to the next rule, which widens the search. Your operations team builds these rules without code and changes them whenever priorities do."
+  } ]
+}, {
+  "id" : "steps",
+  "name" : "steps",
+  "label" : "Steps",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : 3,
+    "max" : 3,
+    "sorting_label_field" : "steps.tab",
+    "default" : 3
+  },
+  "children" : [ {
+    "id" : "steps.tab",
+    "name" : "tab",
+    "label" : "Tab",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "tab" : "Schedule"
+  }, {
+    "tab" : "Urgent orders"
+  }, {
+    "tab" : "Rules one by one"
+  } ]
+}, {
+  "id" : "notes",
+  "name" : "notes",
+  "label" : "Notes",
+  "help_text" : "The four notes shown while the demo plays, in order: schedule, urgent orders, rules, filter.",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : 4,
+    "max" : 4,
+    "sorting_label_field" : "notes.title",
+    "default" : 4
+  },
+  "children" : [ {
+    "id" : "notes.title",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  }, {
+    "id" : "notes.text",
+    "name" : "text",
+    "label" : "Description",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "title" : "Runs on your schedule",
+    "text" : "eCommerce orders are routed every minute, on the schedule your team sets."
+  }, {
+    "title" : "Urgent orders go first",
+    "text" : "Same-day and next-day orders are routed first, before standard shipping."
+  }, {
+    "title" : "Rules tried one by one",
+    "text" : "The first rule tries stores within 15 miles. Anything it can't place moves to the next rule."
+  }, {
+    "title" : "A filter picks the orders",
+    "text" : "This routing takes orders from the Brokering Queue with these shipping methods. Change the filter and it picks up different orders."
+  } ]
+}, {
+  "id" : "end",
+  "name" : "end",
+  "label" : "End card",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "end.title",
+    "name" : "title",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Routed by your rules."
+  }, {
+    "id" : "end.text",
+    "name" : "text",
+    "label" : "Description",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Routing runs every minute, same-day and next-day orders go first, and anything the nearby stores can't place moves on to a wider search. Your team changes these rules whenever priorities do."
+  }, {
+    "id" : "end.link_text",
+    "name" : "link_text",
+    "label" : "Link text",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Book a demo"
+  }, {
+    "id" : "end.link",
+    "name" : "link",
+    "label" : "Link",
+    "required" : false,
+    "locked" : false,
+    "supported_types" : [ "EXTERNAL", "CONTENT" ],
+    "show_advanced_rel_options" : false,
+    "type" : "link",
+    "display_width" : null,
+    "default" : {
+      "url" : {
+        "type" : "EXTERNAL",
+        "href" : "https://www.hotwax.co/connect",
+        "content_id" : null
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "title" : "Routed by your rules.",
+    "text" : "Routing runs every minute, same-day and next-day orders go first, and anything the nearby stores can't place moves on to a wider search. Your team changes these rules whenever priorities do.",
+    "link_text" : "Book a demo",
+    "link" : {
+      "url" : {
+        "type" : "EXTERNAL",
+        "href" : "https://www.hotwax.co/connect",
+        "content_id" : null
+      },
+      "open_in_new_tab" : false,
+      "no_follow" : false
+    }
+  }
+}, {
+  "id" : "style",
+  "name" : "style",
+  "label" : "Style",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "style.background_color",
+    "name" : "background_color",
+    "label" : "Background color",
+    "required" : false,
+    "locked" : false,
+    "type" : "color",
+    "display_width" : null,
+    "default" : {
+      "color" : "#FFFFFF",
+      "opacity" : 100
+    }
+  } ],
+  "tab" : "STYLE",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "background_color" : {
+      "color" : "#FFFFFF",
+      "opacity" : 100
+    }
+  }
+} ]

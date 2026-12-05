@@ -1,0 +1,204 @@
+.hw-cd--routing .sd .ora { --blue:#3880ff;--line:#e4e4e4;--muted:#666;--active:#3dc2ff;position:relative;height:640px;display:grid;grid-template-columns:200px minmax(0,1fr); font:400 14px/1.35 Roboto,"Helvetica Neue",Arial,sans-serif;color:#000;background:#fff;overflow:hidden;border:1px solid #e3e4e6;border-radius:12px; box-shadow:0 1px 2px rgba(0,0,0,.04);-webkit-font-smoothing:antialiased }
+.hw-cd--routing .ora .i { width:20px;height:20px;flex:none;color:#666;fill:currentColor }
+.hw-cd--routing .ora .i-caret { width:12px;height:12px }
+.hw-cd--routing .ora .i-blue { color:var(--blue) }
+.hw-cd--routing .ora .i-grip { color:#999 }
+.hw-cd--routing .ora small { display:block;font-size:12px;color:var(--muted);line-height:1.35 }
+.hw-cd--routing .ora p { margin:0 }
+.hw-cd--routing .ora-menu { border-right:1px solid var(--line);background:#fff;z-index:3;overflow:hidden }
+.hw-cd--routing .ora-menu__t { height:52px;display:flex;align-items:center;padding:0 14px;font-size:17px;color:#333;box-shadow:0 2px 4px -1px rgba(0,0,0,.2),0 4px 5px 0 rgba(0,0,0,.14);position:relative }
+.hw-cd--routing .ora-mh { background:#f4f5f8;color:#000;font-size:13px;padding:9px 12px }
+.hw-cd--routing .ora-nav { display:flex;align-items:center;gap:18px;height:42px;padding:0 12px;position:relative;white-space:nowrap }
+.hw-cd--routing .ora-nav::after { content:"";position:absolute;left:50px;right:0;bottom:0;height:1px;background:var(--line) }
+.hw-cd--routing .ora-nav.is-on { color:var(--active) }
+.hw-cd--routing .ora-nav.is-on .i { color:var(--active) }
+.hw-cd--routing .ora-main { position:relative;display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden;background:#fff }
+.hw-cd--routing .sd .ora { grid-template-rows:minmax(0,1fr) }
+.hw-cd--routing .ora-top { height:52px;flex:none;display:flex;align-items:center;gap:22px;padding:0 16px;box-shadow:0 2px 4px -1px rgba(0,0,0,.2),0 4px 5px 0 rgba(0,0,0,.14);z-index:2 }
+.hw-cd--routing .ora-top .i { color:#333 }
+.hw-cd--routing .ora-top__t { font-size:17px;font-weight:500;color:#333;flex:1 }
+.hw-cd--routing .ora-saved { display:flex;align-items:center;gap:6px;color:#999;font-size:13px;font-weight:500;letter-spacing:.05em }
+.hw-cd--routing .ora-saved .i { width:16px;height:16px;color:#999 }
+.hw-cd--routing .ora-scroll { flex:1;min-height:0;overflow:hidden;position:relative }
+.hw-cd--routing .ora-track { display:flex;gap:12px;padding:14px 10px;width:max-content;transition:transform .5s cubic-bezier(.22,.61,.36,1) }
+.hw-cd--routing .ora-col { display:flex;flex-direction:column;gap:12px }
+.hw-cd--routing .ora-col--group { width:250px }
+.hw-cd--routing .ora-col--routing { width:320px }
+.hw-cd--routing .ora-col--rules { width:270px;gap:0 }
+.hw-cd--routing .ora-col--rule { width:280px }
+.hw-cd--routing .ora-card { background:#fff;border-radius:4px;box-shadow:0 3px 1px -2px rgba(0,0,0,.2),0 2px 2px 0 rgba(0,0,0,.14),0 1px 5px 0 rgba(0,0,0,.12) }
+.hw-cd--routing .ora-pad { padding:12px 14px }
+.hw-cd--routing .ora-h { font-size:18px;color:#000;line-height:1.25 }
+.hw-cd--routing .ora-h--b { font-weight:500 }
+.hw-cd--routing .ora-sub { font-size:12px;color:var(--muted);margin-top:2px!important;letter-spacing:.02em }
+.hw-cd--routing .ora-desc { font-size:12px;color:var(--muted);margin-top:6px!important }
+.hw-cd--routing .ora-over { font-size:12px;color:var(--muted);margin-bottom:2px!important }
+.hw-cd--routing .ora-li { display:flex;align-items:center;gap:12px;min-height:44px;padding:4px 14px;border-top:1px solid var(--line) }
+.hw-cd--routing .ora-li>span:first-of-type { flex:1 }
+.hw-cd--routing .ora-end { flex:none!important;text-align:right }
+.hw-cd--routing .ora-lh { display:flex;justify-content:space-between;align-items:center;font-size:13px;padding:6px 4px 0;margin:0 }
+.hw-cd--routing .ora-link { display:inline-flex;align-items:center;gap:6px;color:var(--blue);font-size:13px;font-weight:500;letter-spacing:.04em }
+.hw-cd--routing .ora-link .i { width:16px;height:16px;color:var(--blue) }
+.hw-cd--routing .ora-routing { display:grid;grid-template-columns:1fr auto;gap:10px 8px;padding:12px 14px;font-size:15px;border:2px solid transparent }
+.hw-cd--routing .ora-routing.is-sel { border-color:var(--blue) }
+.hw-cd--routing .ora-seq { border:1px solid #999;border-radius:16px;padding:6px 12px;font-size:13px;color:#333 }
+.hw-cd--routing .ora-badge { display:inline-block;justify-self:start;background:#92949c;color:#fff;font-size:11px;font-weight:700;border-radius:4px;padding:3px 6px;letter-spacing:.02em }
+.hw-cd--routing .ora-badge--ok { background:#2dd36f }
+.hw-cd--routing .ora-badge--sel { background:var(--blue);justify-self:end }
+.hw-cd--routing .ora-rhead { display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 0 12px 14px }
+.hw-cd--routing .ora-rmeta .ora-li { border-top:0;padding:0 10px 0 0;min-height:40px }
+.hw-cd--routing .ora-rmeta .ora-li+.ora-li { border-top:1px solid var(--line) }
+.hw-cd--routing .ora-dash { flex:none!important;background:#eee;border-radius:50%;width:24px;height:24px;display:grid;place-items:center;color:#666 }
+.hw-cd--routing .ora-obtns { display:flex;gap:6px;margin-top:10px;flex-wrap:wrap }
+.hw-cd--routing .ora-obtn { display:inline-flex;align-items:center;gap:5px;border:1px solid #999;color:#666;border-radius:4px;padding:4px 7px;font-size:11px;font-weight:500;letter-spacing:.06em }
+.hw-cd--routing .ora-obtn .i { width:13px;height:13px }
+.hw-cd--routing .ora-obtn--blue { border-color:var(--blue);color:var(--blue) }
+.hw-cd--routing .ora-obtn--blue .i { color:var(--blue) }
+.hw-cd--routing .ora-ch { display:flex;align-items:center;gap:18px;min-height:46px;padding:0 14px;font-size:15px }
+.hw-cd--routing .ora-ch>span { flex:1 }
+.hw-cd--routing .ora-green { color:#2dd36f!important }
+.hw-cd--routing .ora-rules { margin-top:8px }
+.hw-cd--routing .ora-rule { display:flex;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line);font-size:15px }
+.hw-cd--routing .ora-rule>span { flex:1 }
+.hw-cd--routing .ora-addrule { align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin:14px 0 0;border:2px solid var(--blue);border-radius:5px;padding:8px 14px;color:var(--blue);font-size:13px;font-weight:500;letter-spacing:.06em }
+.hw-cd--routing .ora-addrule .i { width:16px;height:16px;color:var(--blue) }
+.hw-cd--routing .ora-tog { flex:none!important;width:34px;height:14px;border-radius:7px;background:#ccc;position:relative }
+.hw-cd--routing .ora-tog::after { content:"";position:absolute;left:-2px;top:-3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.35) }
+.hw-cd--routing .ora[data-mode="min"] [data-sheet-toggle] .i { transform:rotate(180deg) }
+.hw-cd--routing .ora .sd-callout { width:300px }
+.hw-cd.hw-cd--routing .hw-cd__points { display:grid;gap:32px;grid-template-columns:repeat(3,minmax(0,1fr));list-style:none;margin:48px 0 56px;padding:0 }
+.hw-cd.hw-cd--routing .hw-cd__tile { flex:0 0 auto;margin:calc(.65em - 12px) 0 0 }
+.hw-cd.hw-cd--routing .hw-cd__icon,.hw-cd.hw-cd--routing .hw-cd__tile { display:block;height:24px;width:24px }
+.hw-cd.hw-cd--routing .hw-cd__icon { color:var(--color-primary,#ec2227);fill:currentcolor }
+.hw-cd.hw-cd--routing .hw-cd__point-title { align-items:flex-start;display:flex;gap:10px;margin:0 0 .5em }
+.hw-cd.hw-cd--routing .hw-cd__point { margin-bottom:.2em }
+.hw-cd.hw-cd--routing .hw-cd__point-text { margin:0 }
+.hw-cd.hw-cd--routing .sd-tabs { grid-template-columns:repeat(3,minmax(0,1fr)) }
+.hw-cd.hw-cd--routing .sd .ora { height:802px }
+.hw-cd.hw-cd--routing .ora-li.is-target,.hw-cd.hw-cd--routing .ora-li.is-auto-tap { border-radius:4px }
+.hw-cd.hw-cd--routing .ora-track { transition:transform .6s cubic-bezier(.22,.61,.36,1) }
+.hw-cd.hw-cd--routing .ora[data-shift="1"] .ora-track { transform:translateX(var(--sx,-284px)) }
+.hw-cd.hw-cd--routing .ora .ora-col--rule { visibility:visible }
+.hw-cd.hw-cd--routing .ora-col--group { width:272px }
+.hw-cd.hw-cd--routing .or-arrow { position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:20;overflow:visible }
+.hw-cd.hw-cd--routing .or-arrow path[data-arrow-path] { fill:none;stroke:#3880ff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1 1;stroke-dashoffset:1;opacity:0 }
+.hw-cd.hw-cd--routing .or-arrow.is-in path[data-arrow-path] { opacity:1;stroke-dashoffset:0;transition:stroke-dashoffset .8s cubic-bezier(.16,1,.3,1),opacity .2s ease }
+.hw-cd.hw-cd--routing .or-arrow marker path { opacity:0;transition:opacity .2s ease .65s }
+.hw-cd.hw-cd--routing .or-arrow.is-in marker path { opacity:1 }
+.hw-cd.hw-cd--routing .ora-rule.is-next { background:rgba(56,128,255,.10);transition:background-color .4s ease }
+.hw-cd.hw-cd--routing .ora-routing { padding:12px }
+.hw-cd.hw-cd--routing .ora-rhead { padding-right:14px }
+.hw-cd.hw-cd--routing .ora-rmeta .ora-li { padding-right:0 }
+.hw-cd.hw-cd--routing .ora-rhead--rule2 { padding-right:14px }
+.hw-cd.hw-cd--routing .ora-nav { height:38px }
+.hw-cd.hw-cd--routing .ora-mh { padding:7px 12px }
+.hw-cd.hw-cd--routing .ora-foot { margin-top:auto;padding:10px 12px;font-size:13px;color:#000;border-top:1px solid var(--line) }
+.hw-cd.hw-cd--routing .ora-foot small { font-size:11px;letter-spacing:.04em }
+.hw-cd.hw-cd--routing .ora-stat .i { color:#666 }
+.hw-cd.hw-cd--routing .ora-stat small { font-size:11px }
+.hw-cd.hw-cd--routing .ora-sched { display:grid;gap:4px }
+.hw-cd.hw-cd--routing .ora-sch-top { display:flex;justify-content:space-between;align-items:center;gap:8px }
+.hw-cd.hw-cd--routing .ora-sch-act { display:flex;justify-content:space-between;align-items:center;margin-top:10px }
+.hw-cd.hw-cd--routing .ora-runnow { border:1.5px solid #222;border-radius:4px;padding:3px 7px;font-size:11px;font-weight:500;letter-spacing:.06em }
+.hw-cd.hw-cd--routing .ora-hist { display:inline-flex;align-items:center;gap:5px;color:#999;font-size:11px;font-weight:500;letter-spacing:.06em }
+.hw-cd.hw-cd--routing .ora-hist .i { width:13px;height:13px;color:#999 }
+.hw-cd.hw-cd--routing .ora-seq { display:inline-flex;align-items:center;gap:6px }
+.hw-cd.hw-cd--routing .ora-seq .i { width:16px;height:16px }
+.hw-cd.hw-cd--routing .ora-col--route { width:540px;gap:12px }
+.hw-cd.hw-cd--routing .ora-route2 { display:grid;grid-template-columns:288px 240px;gap:12px;align-items:start }
+.hw-cd.hw-cd--routing .ora-col--routing,.hw-cd.hw-cd--routing .ora-col--rules { width:auto }
+.hw-cd.hw-cd--routing .ora-col--rules .ora-view { gap:0 }
+.hw-cd.hw-cd--routing .ora-addrule { margin-top:12px }
+.hw-cd.hw-cd--routing .ora-col--rule { width:424px;margin-left:104px }
+.hw-cd.hw-cd--routing .ora-rhead--rule2 { grid-template-columns:1fr auto;padding-right:14px }
+.hw-cd.hw-cd--routing .ora-rule2 { display:grid;grid-template-columns:232px 180px;gap:12px;align-items:start }
+.hw-cd.hw-cd--routing .ora-rule2__a,.hw-cd.hw-cd--routing .ora-rule2__b { display:flex;flex-direction:column;gap:12px }
+.hw-cd.hw-cd--routing .ora-br { flex-basis:100%;height:0 }
+.hw-cd.hw-cd--routing .ora-cdesc { font-size:12px;color:var(--muted);padding:0 14px 8px }
+.hw-cd.hw-cd--routing .ora-li--off span:first-child { color:#999 }
+.hw-cd.hw-cd--routing .ora-li>span:first-of-type { white-space:nowrap }
+.hw-cd.hw-cd--routing .ora-li--off>span:first-of-type { white-space:normal }
+.hw-cd.hw-cd--routing .ora-col--rule .ora-li { gap:8px }
+.hw-cd.hw-cd--routing .ora-col--route .ora-li { gap:8px }
+.hw-cd.hw-cd--routing .ora-col--rule { opacity:0;transform:translateY(-14px);transition:opacity .5s cubic-bezier(.22,.61,.36,1),transform .5s cubic-bezier(.22,.61,.36,1) }
+.hw-cd.hw-cd--routing .ora[data-rule="1"] .ora-col--rule { opacity:1;transform:none }
+.hw-cd.hw-cd--routing .ora-swap { display:grid }
+.hw-cd.hw-cd--routing .ora-swap>.ora-view { grid-area:1/1;display:flex;flex-direction:column;gap:12px;transition:opacity .28s ease .12s,transform .28s cubic-bezier(.22,.61,.36,1) .12s }
+.hw-cd.hw-cd--routing .ora-col--rules .ora-view { gap:0 }
+.hw-cd.hw-cd--routing .ora[data-route="sd"] [data-view="std"] { opacity:0;transform:translateX(-16px);pointer-events:none;transition:opacity .16s ease,transform .16s ease }
+.hw-cd.hw-cd--routing .ora:not([data-route="sd"]) [data-view="sd"] { opacity:0;transform:translateX(16px);pointer-events:none;transition:opacity .16s ease,transform .16s ease }
+.hw-cd.hw-cd--routing .ora[data-route="sd"] [data-t="sd"],.hw-cd.hw-cd--routing .ora:not([data-route="sd"]) [data-t="std"] { border-color:var(--blue) }
+.hw-cd.hw-cd--routing .ora[data-route="sd"] [data-t="std"],.hw-cd.hw-cd--routing .ora:not([data-route="sd"]) [data-t="sd"] { border-color:transparent }
+.hw-cd.hw-cd--routing .ora-routing .ora-badge--sel { opacity:0;transition:opacity .25s }
+.hw-cd.hw-cd--routing .ora[data-route="sd"] [data-t="sd"] .ora-badge--sel,.hw-cd.hw-cd--routing .ora:not([data-route="sd"]) [data-t="std"] .ora-badge--sel { opacity:1 }
+.hw-cd.hw-cd--routing .ora-rule.is-open { background:#f4f5f8 }
+.hw-cd.hw-cd--routing .ora .ora-li { transition:background-color .6s ease }
+.hw-cd.hw-cd--routing .ora .ora-li.is-tint { background-color:rgba(56,128,255,.10);transition:background-color .2s ease }
+.hw-cd.hw-cd--routing .ora [data-t] { position:relative;transition:box-shadow .3s cubic-bezier(.22,.61,.36,1),border-color .25s ease,background-color .25s ease,transform .12s ease }
+.hw-cd.hw-cd--routing .ora .is-press { transform:scale(.97) }
+.hw-cd.hw-cd--routing .ora-routing,.hw-cd.hw-cd--routing .ora-rule { overflow:hidden }
+.hw-cd.hw-cd--routing .is-auto-tap { animation:sd-auto-tap .45s ease-out }
+.hw-cd.hw-cd--routing .sd-callout { transition:opacity .35s cubic-bezier(.22,.61,.36,1),transform .35s cubic-bezier(.22,.61,.36,1) }
+.hw-cd.hw-cd--routing .ora .sd-callout { width:290px }
+.hw-cd.hw-cd--routing .sd-callout__title { font-size:16px }
+.hw-cd.hw-cd--routing .sd-callout__text { font-size:15px;line-height:1.55;color:#e6e6e6 }
+.hw-cd.hw-cd--routing .sd-tab__bar i { transform:scaleX(0) }
+.hw-cd.hw-cd--routing .sd.sd--guided>.sd-note>* { transition:opacity .3s cubic-bezier(.22,.61,.36,1) }
+.hw-cd.hw-cd--routing .sd.sd--guided>.sd-note:not(.is-in)>* { opacity:0 }
+.hw-cd.hw-cd--routing .ora .sd-callout { width:300px }
+.hw-cd--routing .or-mc { display:flex;justify-content:flex-end;margin-top:12px }
+.hw-cd.hw-cd--routing .sd-done { z-index:40 }
+.hw-cd.hw-cd--routing .sd .ora { height:902px }
+@media (max-width:991px) {
+  .hw-cd--routing .sd .ora { height:600px;grid-template-columns:1fr }
+  .hw-cd--routing .ora-menu { display:none }
+  .hw-cd.hw-cd--routing .ora[data-shift="1"] .ora-track { transform:translateX(var(--sx,-616px)) }
+  .hw-cd.hw-cd--routing .ora .sd-callout { display:none }
+  .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note { display:block;visibility:visible!important;position:static;width:auto;margin-top:12px;transform:none;opacity:0;transition:opacity .3s ease-out }
+  .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note.is-in { opacity:1 }
+  .hw-cd.hw-cd--routing .sd .ora { height:772px }
+  .hw-cd.hw-cd--routing .sd .ora { height:892px }
+}
+@media (max-width:640px) {
+  .hw-cd--routing .sd .ora { height:520px }
+  .hw-cd--routing .ora-top { gap:16px }
+  .hw-cd--routing .ora-track { width:auto;display:block;padding:10px }
+  .hw-cd--routing .ora-col { width:auto!important }
+  .hw-cd--routing .ora-top { gap:12px;padding:0 12px }
+  .hw-cd--routing .ora-top__t { font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0 }
+  .hw-cd.hw-cd--routing .hw-cd__points { gap:24px;grid-template-columns:1fr;margin:32px 0 40px }
+  .hw-cd.hw-cd--routing .sd .ora { height:480px }
+  .hw-cd.hw-cd--routing .ora-track { width:auto;display:block;padding:10px }
+  .hw-cd.hw-cd--routing .ora[data-shift="1"] .ora-track { transform:none }
+  .hw-cd.hw-cd--routing .ora-col { width:auto!important }
+  .hw-cd.hw-cd--routing .ora-col--rule { margin-left:0 }
+  .hw-cd.hw-cd--routing .ora-route2,.hw-cd.hw-cd--routing .ora-rule2 { grid-template-columns:1fr }
+  .hw-cd.hw-cd--routing .ora:not([data-shift="1"]) .ora-col:not(.ora-col--group) { display:none }
+  .hw-cd.hw-cd--routing .ora[data-shift="1"] .ora-col:not(.ora-col--rule) { display:none }
+  .hw-cd.hw-cd--routing .ora[data-pv="route"]:not([data-shift="1"]) .ora-col--group { display:none }
+  .hw-cd.hw-cd--routing .ora[data-pv="route"]:not([data-shift="1"]) .ora-col--route { display:flex }
+  .hw-cd.hw-cd--routing .ora[data-shift="1"] .ora-col--rule { opacity:1;transform:none }
+  .hw-cd.hw-cd--routing .ora-top { gap:12px;padding:0 12px }
+  .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note { display:block;visibility:visible!important;position:static;width:auto;margin-top:12px;transform:none;opacity:0;transition:opacity .3s ease-out }
+  .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note.is-in { opacity:1 }
+  .hw-cd.hw-cd--routing .sd-tabs { margin-bottom:12px }
+  .hw-cd.hw-cd--routing .sd .ora { height:480px }
+}
+@media (min-width:1200px) {
+  .hw-cd.hw-cd--routing .sd .ora { grid-template-columns:200px minmax(0,1fr) }
+  .hw-cd.hw-cd--routing .ora-menu { display:flex;flex-direction:column }
+}
+@media (max-width:1199px) {
+  .hw-cd.hw-cd--routing .sd .ora { grid-template-columns:minmax(0,1fr) }
+  .hw-cd.hw-cd--routing .sd .ora .ora-menu { display:none }
+}
+@media (min-width:768px) {
+  .hw-cd.hw-cd--routing .ora[data-edge="l"] .ora-scroll { -webkit-mask-image:linear-gradient(90deg,transparent,#000 32px);mask-image:linear-gradient(90deg,transparent,#000 32px) }
+  .hw-cd.hw-cd--routing .ora[data-edge="r"] .ora-scroll { -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent) }
+  .hw-cd.hw-cd--routing .ora[data-edge="lr"] .ora-scroll { -webkit-mask-image:linear-gradient(90deg,transparent,#000 32px,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,transparent,#000 32px,#000 calc(100% - 32px),transparent) }
+}
+.hw-cd.hw-cd--routing .or-ripple { position:absolute;border-radius:50%;background:rgba(56,128,255,.22);transform:scale(0);opacity:1;pointer-events:none;animation:or-rip .6s cubic-bezier(.22,.61,.36,1) forwards }
+@keyframes or-rip { to { transform:scale(1);opacity:0 } }
+@media (min-width:992px) {
+  .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note { display:block;position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap }
+}
