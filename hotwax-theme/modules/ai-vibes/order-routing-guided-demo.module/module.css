@@ -150,39 +150,39 @@
 .hw-cd.hw-cd--routing .sd-done { z-index:40 }
 .hw-cd.hw-cd--routing .sd .ora { height:902px }
 @media (max-width:991px) {
-  .hw-cd--routing .sd .ora { height:600px;grid-template-columns:1fr }
-  .hw-cd--routing .ora-menu { display:none }
-  .hw-cd.hw-cd--routing .ora[data-shift="1"] .ora-track { transform:translateX(var(--sx,-616px)) }
-  .hw-cd.hw-cd--routing .ora .sd-callout { display:none }
+  .hw-cd--routing .sd .ora:not(.is-cam) { height:600px;grid-template-columns:1fr }
+  .hw-cd--routing .ora:not(.is-cam) .ora-menu { display:none }
+  .hw-cd.hw-cd--routing .ora[data-shift="1"]:not(.is-cam) .ora-track { transform:translateX(var(--sx,-616px)) }
+  .hw-cd.hw-cd--routing .ora:not(.is-cam) .sd-callout { display:none }
   .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note { display:block;visibility:visible!important;position:static;width:auto;margin-top:12px;transform:none;opacity:0;transition:opacity .3s ease-out }
   .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note.is-in { opacity:1 }
-  .hw-cd.hw-cd--routing .sd .ora { height:772px }
-  .hw-cd.hw-cd--routing .sd .ora { height:892px }
+  .hw-cd.hw-cd--routing .sd .ora:not(.is-cam) { height:772px }
+  .hw-cd.hw-cd--routing .sd .ora:not(.is-cam) { height:892px }
 }
 @media (max-width:640px) {
-  .hw-cd--routing .sd .ora { height:520px }
-  .hw-cd--routing .ora-top { gap:16px }
-  .hw-cd--routing .ora-track { width:auto;display:block;padding:10px }
-  .hw-cd--routing .ora-col { width:auto!important }
-  .hw-cd--routing .ora-top { gap:12px;padding:0 12px }
-  .hw-cd--routing .ora-top__t { font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0 }
+  .hw-cd--routing .sd .ora:not(.is-cam) { height:520px }
+  .hw-cd--routing .ora:not(.is-cam) .ora-top { gap:16px }
+  .hw-cd--routing .ora:not(.is-cam) .ora-track { width:auto;display:block;padding:10px }
+  .hw-cd--routing .ora:not(.is-cam) .ora-col { width:auto!important }
+  .hw-cd--routing .ora:not(.is-cam) .ora-top { gap:12px;padding:0 12px }
+  .hw-cd--routing .ora:not(.is-cam) .ora-top__t { font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0 }
   .hw-cd.hw-cd--routing .hw-cd__points { gap:24px;grid-template-columns:1fr;margin:32px 0 40px }
-  .hw-cd.hw-cd--routing .sd .ora { height:480px }
-  .hw-cd.hw-cd--routing .ora-track { width:auto;display:block;padding:10px }
-  .hw-cd.hw-cd--routing .ora[data-shift="1"] .ora-track { transform:none }
-  .hw-cd.hw-cd--routing .ora-col { width:auto!important }
-  .hw-cd.hw-cd--routing .ora-col--rule { margin-left:0 }
-  .hw-cd.hw-cd--routing .ora-route2,.hw-cd.hw-cd--routing .ora-rule2 { grid-template-columns:1fr }
-  .hw-cd.hw-cd--routing .ora:not([data-shift="1"]) .ora-col:not(.ora-col--group) { display:none }
-  .hw-cd.hw-cd--routing .ora[data-shift="1"] .ora-col:not(.ora-col--rule) { display:none }
-  .hw-cd.hw-cd--routing .ora[data-pv="route"]:not([data-shift="1"]) .ora-col--group { display:none }
-  .hw-cd.hw-cd--routing .ora[data-pv="route"]:not([data-shift="1"]) .ora-col--route { display:flex }
-  .hw-cd.hw-cd--routing .ora[data-shift="1"] .ora-col--rule { opacity:1;transform:none }
-  .hw-cd.hw-cd--routing .ora-top { gap:12px;padding:0 12px }
+  .hw-cd.hw-cd--routing .sd .ora:not(.is-cam) { height:480px }
+  .hw-cd.hw-cd--routing .ora:not(.is-cam) .ora-track { width:auto;display:block;padding:10px }
+  .hw-cd.hw-cd--routing .ora[data-shift="1"]:not(.is-cam) .ora-track { transform:none }
+  .hw-cd.hw-cd--routing .ora:not(.is-cam) .ora-col { width:auto!important }
+  .hw-cd.hw-cd--routing .ora:not(.is-cam) .ora-col--rule { margin-left:0 }
+  .hw-cd.hw-cd--routing .ora:not(.is-cam) .ora-route2,.hw-cd.hw-cd--routing .ora:not(.is-cam) .ora-rule2 { grid-template-columns:1fr }
+  .hw-cd.hw-cd--routing .ora:not([data-shift="1"]):not(.is-cam) .ora-col:not(.ora-col--group) { display:none }
+  .hw-cd.hw-cd--routing .ora[data-shift="1"]:not(.is-cam) .ora-col:not(.ora-col--rule) { display:none }
+  .hw-cd.hw-cd--routing .ora[data-pv="route"]:not([data-shift="1"]):not(.is-cam) .ora-col--group { display:none }
+  .hw-cd.hw-cd--routing .ora[data-pv="route"]:not([data-shift="1"]):not(.is-cam) .ora-col--route { display:flex }
+  .hw-cd.hw-cd--routing .ora[data-shift="1"]:not(.is-cam) .ora-col--rule { opacity:1;transform:none }
+  .hw-cd.hw-cd--routing .ora:not(.is-cam) .ora-top { gap:12px;padding:0 12px }
   .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note { display:block;visibility:visible!important;position:static;width:auto;margin-top:12px;transform:none;opacity:0;transition:opacity .3s ease-out }
   .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note.is-in { opacity:1 }
   .hw-cd.hw-cd--routing .sd-tabs { margin-bottom:12px }
-  .hw-cd.hw-cd--routing .sd .ora { height:480px }
+  .hw-cd.hw-cd--routing .sd .ora:not(.is-cam) { height:480px }
 }
 @media (min-width:1200px) {
   .hw-cd.hw-cd--routing .sd .ora { grid-template-columns:200px minmax(0,1fr) }
@@ -201,4 +201,13 @@
 @keyframes or-rip { to { transform:scale(1);opacity:0 } }
 @media (min-width:992px) {
   .hw-cd.hw-cd--routing .sd.sd--guided>.sd-note { display:block;position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap }
+}
+
+@media (max-width:640px) {
+  .hw-cd.hw-cd--routing .sd-window.is-camwin { position:relative;height:492px;padding:0;overflow:hidden;background:#fff;box-shadow:0 0 0 1px #e3e3e3 }
+  .hw-cd.hw-cd--routing .ora.is-cam .sd-callout { display:none }
+  .hw-cd.hw-cd--routing .sd .ora.is-cam { width:1060px;max-width:none;height:902px;border:0;border-radius:0;box-shadow:none;transform-origin:0 0 }
+  .hw-cd.hw-cd--routing .ora.is-cam[data-edge="l"] .ora-scroll { -webkit-mask-image:linear-gradient(90deg,transparent,#000 32px);mask-image:linear-gradient(90deg,transparent,#000 32px) }
+  .hw-cd.hw-cd--routing .ora.is-cam[data-edge="r"] .ora-scroll { -webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 32px),transparent) }
+  .hw-cd.hw-cd--routing .ora.is-cam[data-edge="lr"] .ora-scroll { -webkit-mask-image:linear-gradient(90deg,transparent,#000 32px,#000 calc(100% - 32px),transparent);mask-image:linear-gradient(90deg,transparent,#000 32px,#000 calc(100% - 32px),transparent) }
 }
