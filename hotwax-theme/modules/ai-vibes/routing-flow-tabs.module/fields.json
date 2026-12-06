@@ -1,0 +1,263 @@
+[ {
+  "id" : "heading",
+  "name" : "heading",
+  "label" : "Heading",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "heading.text",
+    "name" : "text",
+    "label" : "Title",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Different orders, different rules"
+  }, {
+    "id" : "heading.description",
+    "name" : "description",
+    "label" : "Description",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "Your team builds a routing for each kind of order and changes it whenever priorities change. Routings run in order, so the first one gets the stock first, and one can wait in draft until it is needed."
+  }, {
+    "id" : "heading.anchor_id",
+    "name" : "anchor_id",
+    "label" : "Anchor ID",
+    "help_text" : "Optional. Lets a menu link jump to this section.",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "text" : "Different orders, different rules",
+    "description" : "Your team builds a routing for each kind of order and changes it whenever priorities change. Routings run in order, so the first one gets the stock first, and one can wait in draft until it is needed.",
+    "anchor_id" : ""
+  }
+}, {
+  "id" : "routings",
+  "name" : "routings",
+  "label" : "Routings",
+  "help_text" : "Two or three routings, one tab each, in the order they run.",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : 2,
+    "max" : 3,
+    "sorting_label_field" : "routings.tab",
+    "default" : 3
+  },
+  "children" : [ {
+    "id" : "routings.tab",
+    "name" : "tab",
+    "label" : "Tab",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  }, {
+    "id" : "routings.draft",
+    "name" : "draft",
+    "label" : "Show Draft label",
+    "required" : false,
+    "locked" : false,
+    "display" : "checkbox",
+    "type" : "boolean",
+    "display_width" : null,
+    "default" : false
+  }, {
+    "id" : "routings.runs",
+    "name" : "runs",
+    "label" : "Runs",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  }, {
+    "id" : "routings.select_orders",
+    "name" : "select_orders",
+    "label" : "Select orders",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  }, {
+    "id" : "routings.handle_first",
+    "name" : "handle_first",
+    "label" : "Handle first",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : ""
+  }, {
+    "id" : "routings.rules",
+    "name" : "rules",
+    "label" : "Rules",
+    "required" : false,
+    "locked" : false,
+    "occurrence" : {
+      "min" : 3,
+      "max" : 3,
+      "sorting_label_field" : "routings.rules.title",
+      "default" : 3
+    },
+    "children" : [ {
+      "id" : "routings.rules.title",
+      "name" : "title",
+      "label" : "Title",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : ""
+    }, {
+      "id" : "routings.rules.icon",
+      "name" : "icon",
+      "label" : "Icon",
+      "required" : false,
+      "locked" : false,
+      "display" : "select",
+      "choices" : [ [ "stores", "Stores" ], [ "warehouses", "Warehouses" ], [ "all", "All locations" ] ],
+      "multiple" : false,
+      "reordering_enabled" : true,
+      "preset" : null,
+      "type" : "choice",
+      "display_width" : null,
+      "default" : "stores"
+    }, {
+      "id" : "routings.rules.find",
+      "name" : "find",
+      "label" : "Find inventory",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : ""
+    }, {
+      "id" : "routings.rules.allocate",
+      "name" : "allocate",
+      "label" : "Allocate",
+      "required" : false,
+      "locked" : false,
+      "allow_new_line" : false,
+      "type" : "text",
+      "display_width" : null,
+      "default" : ""
+    } ],
+    "tab" : "CONTENT",
+    "expanded" : false,
+    "group_occurrence_meta" : null,
+    "type" : "group",
+    "display_width" : null,
+    "default" : [ {
+      "title" : "Nearby stores",
+      "icon" : "stores",
+      "find" : "Stores within 15 miles with more than 1 unit in stock. Closest first, then most stock.",
+      "allocate" : "Whole orders only. Anything not placed moves to rule 2."
+    }, {
+      "title" : "Wider search",
+      "icon" : "all",
+      "find" : "Stores and warehouses within 100 miles. Closest first.",
+      "allocate" : "Whole orders only. Anything not placed moves to rule 3."
+    }, {
+      "title" : "Last resort",
+      "icon" : "all",
+      "find" : "Every store and warehouse, closest first.",
+      "allocate" : "Orders can split. Anything left waits in the unfillable queue, with an auto-cancel date."
+    } ]
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ {
+    "tab" : "Same-day",
+    "draft" : false,
+    "runs" : "First of the three routings, every minute.",
+    "select_orders" : "Same-day and next-day orders from the Brokering Queue.",
+    "handle_first" : "Fastest shipping method first.",
+    "rules" : [ {
+      "title" : "Nearby stores",
+      "icon" : "stores",
+      "find" : "Stores within 15 miles with more than 1 unit in stock. Closest first, then most stock.",
+      "allocate" : "Whole orders only. Anything not placed moves to rule 2."
+    }, {
+      "title" : "Wider search",
+      "icon" : "all",
+      "find" : "Stores and warehouses within 100 miles. Closest first.",
+      "allocate" : "Whole orders only. Anything not placed moves to rule 3."
+    }, {
+      "title" : "Last resort",
+      "icon" : "all",
+      "find" : "Every store and warehouse, closest first.",
+      "allocate" : "Orders can split. Anything left waits in the unfillable queue, with an auto-cancel date."
+    } ]
+  }, {
+    "tab" : "Standard",
+    "draft" : false,
+    "runs" : "Second, right after same-day orders.",
+    "select_orders" : "All standard orders from the Brokering Queue.",
+    "handle_first" : "Oldest order first.",
+    "rules" : [ {
+      "title" : "Warehouse first",
+      "icon" : "warehouses",
+      "find" : "Warehouses. Closest first, so the parcel crosses fewer shipping zones.",
+      "allocate" : "Whole orders only. Anything not placed moves to rule 2."
+    }, {
+      "title" : "Stores with stock to spare",
+      "icon" : "stores",
+      "find" : "Stores with more than 3 units in stock. Most stock first.",
+      "allocate" : "Whole orders only. Anything not placed moves to rule 3."
+    }, {
+      "title" : "Last resort",
+      "icon" : "all",
+      "find" : "Every store and warehouse, closest first.",
+      "allocate" : "Whole orders only. Anything not placed moves to the unfillable queue, for the next routing."
+    } ]
+  }, {
+    "tab" : "End of season",
+    "draft" : true,
+    "runs" : "Third, only once the team switches it on. Until then the engine skips it.",
+    "select_orders" : "Standard orders with Fall 2026 styles, from the unfillable queue.",
+    "handle_first" : "Oldest order first.",
+    "rules" : [ {
+      "title" : "Stores with extra stock",
+      "icon" : "stores",
+      "find" : "Stores with more than 2 units in stock. Most weeks of stock first.",
+      "allocate" : "Orders can split across these stores. Anything not placed moves to rule 2."
+    }, {
+      "title" : "Warehouse",
+      "icon" : "warehouses",
+      "find" : "Warehouses. Closest first.",
+      "allocate" : "Orders can split. Anything not placed moves to rule 3."
+    }, {
+      "title" : "Last resort",
+      "icon" : "all",
+      "find" : "Every store and warehouse, closest first.",
+      "allocate" : "Orders can split. Anything left stays in the unfillable queue, with an auto-cancel date."
+    } ]
+  } ]
+} ]
