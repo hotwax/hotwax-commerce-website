@@ -1,5 +1,6 @@
 .routing-flow-tabs .hw-tabs { display:inline-flex;max-width:100%;gap:2px;padding:4px;border:1px solid rgba(32,33,36,.14);border-radius:999px;background:#fff;overflow-x:auto;scrollbar-width:none }
 .routing-flow-tabs .hw-tabs::-webkit-scrollbar { display:none }
+.routing-flow-tabs > .fl:not(:first-child) { margin-top:var(--section-space-sm,32px) }
 .routing-flow-tabs .hw-tabs button { all:unset;flex:none;white-space:nowrap;min-height:40px;padding:8px 18px;border-radius:999px;font:var(--font-weight-semibold,600) var(--font-size-sm,1rem)/1.25 var(--font-family-body,"Open Sans",Arial,sans-serif);color:var(--color-text-title,#333);cursor:pointer;display:inline-flex;align-items:center;box-sizing:border-box;transition:background-color .3s cubic-bezier(.16,1,.3,1),color .3s }
 .routing-flow-tabs .hw-tabs button:hover { background:rgba(32,33,36,.04) }
 .routing-flow-tabs .hw-tabs button[aria-selected="true"] { background:var(--color-primary,#ec2227);color:#fff }
@@ -20,7 +21,7 @@
 .routing-flow-tabs .fl-card .fl-title { display:flex;align-items:flex-start;gap:10px;margin:0 0 12px }
 .routing-flow-tabs .fl-card .fl-title .fl-ic { margin-top:calc((1lh - 24px)/2) }
 .routing-flow-tabs .fl-ic { width:24px;height:24px;flex:none;color:var(--color-primary,#ec2227) }
-.routing-flow-tabs .fl-card p:not(.fl-eye) { margin:0 }
+.routing-flow-tabs .fl-card p:not(.fl-eye):not(.fl-title) { margin:0 }
 .routing-flow-tabs .fl-svg { position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:0;pointer-events:none }
 .routing-flow-tabs .fl-svg .fl-track { fill:none;stroke:#cccccc;stroke-width:2 }
 .routing-flow-tabs .fl-svg .fl-end { fill:var(--color-primary,#ec2227);opacity:0 }
