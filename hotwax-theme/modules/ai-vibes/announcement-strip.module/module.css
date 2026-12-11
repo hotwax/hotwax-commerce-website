@@ -47,9 +47,21 @@
   line-height: 1.2;
 }
 
-.hw-ann__title span {
+.hw-ann__detail {
   color: #cfd1d4;
   font-weight: 600;
+  text-wrap: balance;
+}
+
+.hw-ann__detail::before {
+  content: "· ";
+}
+
+.hw-ann__side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
 }
 
 .hw-ann__count {
@@ -96,8 +108,23 @@
   color: var(--color-primary, #ec2227);
 }
 
+@media (max-width: 1199px) {
+  .hw-ann__detail {
+    display: block;
+  }
+
+  .hw-ann__detail::before {
+    content: none;
+  }
+}
+
 @media (max-width: 991px) {
   .hw-ann__inner {
+    flex-wrap: wrap;
+    gap: 10px 24px;
+  }
+
+  .hw-ann__side {
     gap: 24px;
   }
 }
@@ -116,6 +143,11 @@
 
   .hw-ann .hw-ann__title {
     flex-basis: 100%;
+  }
+
+  .hw-ann__side {
+    flex-wrap: wrap;
+    gap: 10px 12px;
   }
 
   .hw-ann__count {

@@ -9,7 +9,9 @@
 {% elif (module.title or '')|trim %}
 <section class="hw-ann" aria-label="{{ module.title|escape_attr }}"{% if bg.color %} style="--hw-ann-bg: {{ bg.css|escape_attr }};"{% endif %} data-hw-ann{% if start_ms %} data-start="{{ start_ms }}"{% endif %}{% if end_ms %} data-end="{{ end_ms }}"{% endif %}>
   <div class="hw-ann__inner">
-    <p class="hw-style-h3 hw-ann__title" data-hw-ann-title data-live="{{ module.live_text|escape_attr }}">{{ module.title|escape }}{% if (module.detail or '')|trim %} <span>· {{ module.detail|escape }}</span>{% endif %}</p>
+    <p class="hw-style-h3 hw-ann__title" data-hw-ann-title data-live="{{ module.live_text|escape_attr }}">{{ module.title|escape }}{% if (module.detail or '')|trim %} <span class="hw-ann__detail">{{ module.detail|escape }}</span>{% endif %}</p>
+    {% if start_ms or ((module.link_text or '')|trim and href) %}
+    <div class="hw-ann__side">
     {% if start_ms %}
     <div class="hw-ann__count" data-hw-ann-count>
       <span class="hw-ann__unit"><b data-d>00</b> days</span>
@@ -20,6 +22,8 @@
     {% if (module.link_text or '')|trim and href %}
     {% set rel = [] %}{% if module.link.open_in_new_tab %}{% do rel.append('noopener') %}{% endif %}{% if module.link.no_follow %}{% do rel.append('nofollow') %}{% endif %}
     <a class="hw-more hw-ann__link" href="{{ href|escape_attr }}"{% if module.link.open_in_new_tab %} target="_blank"{% endif %}{% if rel %} rel="{{ rel|join(' ') }}"{% endif %}>{{ module.link_text|escape }}</a>
+    {% endif %}
+    </div>
     {% endif %}
   </div>
 </section>
