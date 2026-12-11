@@ -13,12 +13,15 @@
     var count = el.querySelector('[data-hw-ann-count]');
 
     if (end && now > end) {
-      el.remove();
+      el.hidden = true;
       return;
     }
     if (start && now >= start) {
       var live = title && title.getAttribute('data-live');
-      if (live) title.textContent = live;
+      if (live) {
+        title.textContent = live;
+        el.setAttribute('aria-label', live);
+      }
       if (count) count.remove();
       return;
     }
@@ -27,7 +30,7 @@
       count.querySelector('[data-d]').textContent = pad(Math.floor(ms / 864e5));
       count.querySelector('[data-h]').textContent = pad(Math.floor(ms / 36e5) % 24);
       count.querySelector('[data-m]').textContent = pad(Math.floor(ms / 6e4) % 60);
-      count.hidden = false;
+      count.classList.add('is-ready');
     }
   }
 

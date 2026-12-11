@@ -2,12 +2,14 @@
 {% set now_ms = local_dt|unixtimestamp %}
 {% set ended = module.end_time and now_ms > module.end_time %}
 {% set href = module.link.url.href %}
-{% if not ended and (module.title or '')|trim %}
+{% if ended %}
+<section class="hw-ann" hidden></section>
+{% elif (module.title or '')|trim %}
 <section class="hw-ann" aria-label="{{ module.title|escape_attr }}"{% if bg.color %} style="--hw-ann-bg: {{ bg.css|escape_attr }};"{% endif %} data-hw-ann{% if module.start_time %} data-start="{{ module.start_time }}"{% endif %}{% if module.end_time %} data-end="{{ module.end_time }}"{% endif %}>
   <div class="hw-ann__inner">
     <p class="hw-style-h3 hw-ann__title" data-hw-ann-title data-live="{{ module.live_text|escape_attr }}">{{ module.title|escape }}{% if (module.detail or '')|trim %} <span>· {{ module.detail|escape }}</span>{% endif %}</p>
     {% if module.start_time %}
-    <div class="hw-ann__count" data-hw-ann-count hidden>
+    <div class="hw-ann__count" data-hw-ann-count>
       <span class="hw-ann__unit"><b data-d>00</b> days</span>
       <span class="hw-ann__unit"><b data-h>00</b> hrs</span>
       <span class="hw-ann__unit"><b data-m>00</b> min</span>
