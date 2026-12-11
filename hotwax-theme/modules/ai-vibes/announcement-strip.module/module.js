@@ -25,7 +25,11 @@
       if (count) count.remove();
       return;
     }
-    if (start && count) {
+    if (count && !(start > now)) {
+      count.remove();
+      return;
+    }
+    if (count) {
       var ms = start - now;
       count.querySelector('[data-d]').textContent = pad(Math.floor(ms / 864e5));
       count.querySelector('[data-h]').textContent = pad(Math.floor(ms / 36e5) % 24);
