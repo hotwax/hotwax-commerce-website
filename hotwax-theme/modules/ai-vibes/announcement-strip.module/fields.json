@@ -1,129 +1,117 @@
-[
-  {
-    "id": "as_title",
-    "name": "title",
-    "label": "Title",
-    "help_text": "The main line, in white.",
-    "required": false,
-    "locked": false,
-    "allow_new_line": false,
-    "type": "text",
-    "display_width": null,
-    "default": "Meet us at NRF 2027"
-  },
-  {
-    "id": "as_detail",
-    "name": "detail",
-    "label": "Detail",
-    "help_text": "Shown in grey after the title. Leave empty to hide.",
-    "required": false,
-    "locked": false,
-    "allow_new_line": false,
-    "type": "text",
-    "display_width": null,
-    "default": "Booth 6447"
-  },
-  {
-    "id": "as_start_time",
-    "name": "start_time",
-    "label": "Event starts",
-    "help_text": "The countdown counts to this time. Leave empty for an announcement with no countdown.",
-    "required": false,
-    "locked": false,
-    "type": "datetime",
-    "display_width": null,
-    "default": 1799589600000
-  },
-  {
-    "id": "as_end_time",
-    "name": "end_time",
-    "label": "Event ends",
-    "help_text": "After this time the strip hides itself.",
-    "required": false,
-    "locked": false,
-    "type": "datetime",
-    "display_width": null,
-    "default": 1799794800000
-  },
-  {
-    "id": "as_live_text",
-    "name": "live_text",
-    "label": "Text during the event",
-    "help_text": "Replaces the title and countdown between the start and end times.",
-    "required": false,
-    "locked": false,
-    "allow_new_line": false,
-    "type": "text",
-    "display_width": null,
-    "default": "Happening now: find us at booth 6447"
-  },
-  {
-    "id": "as_link_text",
-    "name": "link_text",
-    "label": "Link text",
-    "help_text": "",
-    "required": false,
-    "locked": false,
-    "allow_new_line": false,
-    "type": "text",
-    "display_width": null,
-    "default": "Book a meeting"
-  },
-  {
-    "id": "as_link",
-    "name": "link",
-    "label": "Link",
-    "required": false,
-    "locked": false,
-    "supported_types": [
-      "EXTERNAL",
-      "CONTENT"
-    ],
-    "show_advanced_rel_options": false,
-    "type": "link",
-    "display_width": null,
-    "default": {
-      "url": {
-        "type": "EXTERNAL",
-        "href": "https://www.hotwax.co/join-hotwax-commerce-at-nrf-2027",
-        "content_id": null
-      },
-      "open_in_new_tab": true,
-      "no_follow": false
+[ {
+  "id" : "as_title",
+  "name" : "title",
+  "label" : "Title",
+  "help_text" : "The main line, in white.",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Meet us at NRF 2027"
+}, {
+  "id" : "as_detail",
+  "name" : "detail",
+  "label" : "Detail",
+  "help_text" : "Shown in grey after the title. Leave empty to hide.",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Booth 6447"
+}, {
+  "id" : "as_start_time",
+  "name" : "start_time",
+  "label" : "Event starts",
+  "help_text" : "The countdown counts to this time. Leave empty for an announcement with no countdown.",
+  "required" : false,
+  "locked" : false,
+  "step" : 30,
+  "type" : "datetime",
+  "display_width" : null,
+  "default" : 1799589600000
+}, {
+  "id" : "as_end_time",
+  "name" : "end_time",
+  "label" : "Event ends",
+  "help_text" : "After this time the strip hides itself.",
+  "required" : false,
+  "locked" : false,
+  "step" : 30,
+  "type" : "datetime",
+  "display_width" : null,
+  "default" : 1799794800000
+}, {
+  "id" : "as_live_text",
+  "name" : "live_text",
+  "label" : "Text during the event",
+  "help_text" : "Replaces the title and countdown between the start and end times.",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Happening now: find us at booth 6447"
+}, {
+  "id" : "as_link_text",
+  "name" : "link_text",
+  "label" : "Link text",
+  "help_text" : "",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Book a meeting"
+}, {
+  "id" : "as_link",
+  "name" : "link",
+  "label" : "Link",
+  "required" : false,
+  "locked" : false,
+  "supported_types" : [ "EXTERNAL", "CONTENT" ],
+  "show_advanced_rel_options" : false,
+  "type" : "link",
+  "display_width" : null,
+  "default" : {
+    "url" : {
+      "type" : "EXTERNAL",
+      "href" : "https://www.hotwax.co/join-hotwax-commerce-at-nrf-2027",
+      "content_id" : null
+    },
+    "open_in_new_tab" : true,
+    "no_follow" : false
+  }
+}, {
+  "id" : "as_style",
+  "name" : "style",
+  "label" : "Strip",
+  "required" : false,
+  "locked" : false,
+  "children" : [ {
+    "id" : "as_background_color",
+    "name" : "background_color",
+    "label" : "Background color",
+    "help_text" : "Fill of the strip. The text is white, so keep it dark.",
+    "required" : false,
+    "locked" : false,
+    "type" : "color",
+    "display_width" : null,
+    "default" : {
+      "color" : "#000000",
+      "opacity" : 100
     }
-  },
-  {
-    "id": "as_style",
-    "name": "style",
-    "label": "Strip",
-    "required": false,
-    "locked": false,
-    "children": [
-      {
-        "id": "as_background_color",
-        "name": "background_color",
-        "label": "Background color",
-        "help_text": "Fill of the strip. The text is white, so keep it dark.",
-        "required": false,
-        "locked": false,
-        "type": "color",
-        "display_width": null,
-        "default": {
-          "color": "#000000",
-          "opacity": 100
-        }
-      }
-    ],
-    "tab": "STYLE",
-    "expanded": false,
-    "group_occurrence_meta": null,
-    "type": "group",
-    "display_width": null,
-    "default": {
-      "background_color": {
-        "color": "#000000",
-        "opacity": 100
-      }
+  } ],
+  "tab" : "STYLE",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : {
+    "background_color" : {
+      "color" : "#000000",
+      "opacity" : 100
     }
   }
-]
+} ]
