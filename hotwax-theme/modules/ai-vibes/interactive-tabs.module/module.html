@@ -97,7 +97,7 @@
                 <picture>
                   {% if has_mobile_image %}
                     <source
-                      media="(max-width: 700px)"
+                      media="(max-width: 1024px)"
                       srcset="{{ mobile_image.src|escape_url }}"
                       {% if mobile_image_width %}width="{{ mobile_image_width|escape_attr }}"{% endif %}
                       {% if mobile_image_height %}height="{{ mobile_image_height|escape_attr }}"{% endif %}
